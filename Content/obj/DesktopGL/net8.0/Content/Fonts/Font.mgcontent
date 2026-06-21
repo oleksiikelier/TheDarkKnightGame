@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Fonts/Font.spritefont</SourceFile>
+  <SourceTime>2025-01-21T23:10:25.6422367+01:00</SourceTime>
+  <DestFile>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/bin/DesktopGL/Content/Fonts/Font.xnb</DestFile>
+  <DestTime>2025-01-21T23:18:38.3719159+01:00</DestTime>
+  <Importer>FontDescriptionImporter</Importer>
+  <ImporterTime>2024-08-16T19:05:56+02:00</ImporterTime>
+  <Processor>FontDescriptionProcessor</Processor>
+  <ProcessorTime>2024-08-16T19:05:56+02:00</ProcessorTime>
+  <Parameters>
+    <Key>PremultiplyAlpha</Key>
+    <Value>True</Value>
+  </Parameters>
+  <Parameters>
+    <Key>TextureFormat</Key>
+    <Value>Compressed</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

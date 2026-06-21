@@ -1,0 +1,31 @@
+{
+  "$id": "1",
+  "overallStatistics": {
+    "$id": "2",
+    "runsAttempted": 10,
+    "runsWon": 1,
+    "lifetimeRoomsCleared": 14,
+    "lifetimeKills": 133,
+    "lifetimeRunesCollected": 0,
+    "lifetimeGoldCollected": 89,
+    "lifetimeGoldRecord": 31,
+    "lifetimeChestsOpenedRecord": 0,
+    "lifetimeAllyRevivalRecord": 0,
+    "lifetimeDeaths": 0
+  },
+  "achievements": {
+    "$id": "3",
+    "UnlockedAchievements": {
+      "$id": "4",
+      "$values": [
+        "The Heros Promise",
+        "Speedy Savior",
+        "Swift Deliverance",
+        "Lightning Rescue",
+        "Unscathed Victory",
+        "A sword is all I need",
+        "Bringer of Carnage"
+      ]
+    }
+  }
+}

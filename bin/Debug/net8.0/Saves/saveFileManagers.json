@@ -1,0 +1,274 @@
+{
+  "$id": "1",
+  "gameObjectManagerId": 972,
+  "location": 0,
+  "roomLocation": {
+    "Item1": 0,
+    "Item2": 0
+  },
+  "corridorLocation": {
+    "Item1": {
+      "Item1": 0,
+      "Item2": 0
+    },
+    "Item2": {
+      "Item1": 0,
+      "Item2": 0
+    }
+  },
+  "currentConnectionDirection": 4,
+  "roomManagerGraph": {
+    "$id": "2",
+    "debug": false,
+    "allRooms": {
+      "$id": "3",
+      "$values": [
+        {
+          "Item1": 0,
+          "Item2": 0
+        },
+        {
+          "Item1": 0,
+          "Item2": 1
+        },
+        {
+          "Item1": 0,
+          "Item2": 2
+        },
+        {
+          "Item1": 0,
+          "Item2": 3
+        },
+        {
+          "Item1": 1,
+          "Item2": 0
+        },
+        {
+          "Item1": 1,
+          "Item2": 1
+        },
+        {
+          "Item1": 1,
+          "Item2": 2
+        },
+        {
+          "Item1": 1,
+          "Item2": 3
+        },
+        {
+          "Item1": 2,
+          "Item2": 0
+        },
+        {
+          "Item1": 2,
+          "Item2": 1
+        },
+        {
+          "Item1": 2,
+          "Item2": 2
+        },
+        {
+          "Item1": 2,
+          "Item2": 3
+        },
+        {
+          "Item1": 3,
+          "Item2": 0
+        },
+        {
+          "Item1": 3,
+          "Item2": 1
+        },
+        {
+          "Item1": 3,
+          "Item2": 2
+        },
+        {
+          "Item1": 3,
+          "Item2": 3
+        }
+      ]
+    },
+    "edges": {
+      "$id": "4",
+      "$values": [
+        {
+          "Item1": {
+            "Item1": 0,
+            "Item2": 0
+          },
+          "Item2": {
+            "Item1": 0,
+            "Item2": 1
+          }
+        },
+        {
+          "Item1": {
+            "Item1": 1,
+            "Item2": 0
+          },
+          "Item2": {
+            "Item1": 1,
+            "Item2": 1
+          }
+        },
+        {
+          "Item1": {
+            "Item1": 2,
+            "Item2": 2
+          },
+          "Item2": {
+            "Item1": 3,
+            "Item2": 2
+          }
+        },
+        {
+          "Item1": {
+            "Item1": 0,
+            "Item2": 2
+          },
+          "Item2": {
+            "Item1": 1,
+            "Item2": 2
+          }
+        },
+        {
+          "Item1": {
+            "Item1": 0,
+            "Item2": 0
+          },
+          "Item2": {
+            "Item1": 1,
+            "Item2": 0
+          }
+        },
+        {
+          "Item1": {
+            "Item1": 3,
+            "Item2": 0
+          },
+          "Item2": {
+            "Item1": 3,
+            "Item2": 1
+          }
+        },
+        {
+          "Item1": {
+            "Item1": 0,
+            "Item2": 1
+          },
+          "Item2": {
+            "Item1": 0,
+            "Item2": 2
+          }
+        },
+        {
+          "Item1": {
+            "Item1": 0,
+            "Item2": 3
+          },
+          "Item2": {
+            "Item1": 1,
+            "Item2": 3
+          }
+        },
+        {
+          "Item1": {
+            "Item1": 1,
+            "Item2": 1
+          },
+          "Item2": {
+            "Item1": 2,
+            "Item2": 1
+          }
+        },
+        {
+          "Item1": {
+            "Item1": 2,
+            "Item2": 1
+          },
+          "Item2": {
+            "Item1": 3,
+            "Item2": 1
+          }
+        },
+        {
+          "Item1": {
+            "Item1": 3,
+            "Item2": 2
+          },
+          "Item2": {
+            "Item1": 3,
+            "Item2": 3
+          }
+        },
+        {
+          "Item1": {
+            "Item1": 2,
+            "Item2": 2
+          },
+          "Item2": {
+            "Item1": 2,
+            "Item2": 3
+          }
+        },
+        {
+          "Item1": {
+            "Item1": 2,
+            "Item2": 1
+          },
+          "Item2": {
+            "Item1": 2,
+            "Item2": 2
+          }
+        },
+        {
+          "Item1": {
+            "Item1": 1,
+            "Item2": 2
+          },
+          "Item2": {
+            "Item1": 1,
+            "Item2": 3
+          }
+        },
+        {
+          "Item1": {
+            "Item1": 1,
+            "Item2": 0
+          },
+          "Item2": {
+            "Item1": 2,
+            "Item2": 0
+          }
+        }
+      ]
+    },
+    "finalRooms": {
+      "$id": "5",
+      "$values": [
+        {
+          "Item1": 3,
+          "Item2": 3
+        }
+      ]
+    }
+  },
+  "allVisitedRooms": {
+    "$id": "6",
+    "$values": [
+      {
+        "Item1": 0,
+        "Item2": 0
+      }
+    ]
+  },
+  "allVisitedCorridors": {
+    "$id": "7",
+    "$values": []
+  },
+  "visitedBreakableWallRooms": {
+    "$id": "8",
+    "$values": []
+  }
+}

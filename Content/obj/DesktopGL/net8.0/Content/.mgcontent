@@ -1,0 +1,720 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/Achievement.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/AchievementMenu.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/AchievementsCleaner.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/ASwordIsAllINeed.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/BringerOfCarnage.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/CuteLittlePet.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/LegendaryRescuer.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/LightningRescue.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/Massacre.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/NoviceMisstep.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/ReapersBestFriend.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/ResilientAdventurer.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/SeasonedSavior.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/SlaughterSpree.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/SpeedySavior.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/SwiftDeliverance.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/TheHerosPromise.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/TotalAnnihilation.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Achievements/UnscathedVictory.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/Ally/attack.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/Ally/dead.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/Ally/death.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/Ally/hurt.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/Ally/idle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/Ally/revive.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/Ally/walk.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/allySpritesAtlasVersion.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/FireSpell/fire_spell_end.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/FireSpell/fire_spell_explosion.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/FireSpell/fire_spell_flying_part_centered.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/FireSpell/fire_spell_flying_part.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/HealingSpell/spell_cast.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/HealingSpell/spell_end.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/HealingSpell/spell_hold.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/HealingSpell/spell_release.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/HolySwordsSpell/spell_aftereffect.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/HolySwordsSpell/spell_cast.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/HolySwordsSpell/spell_end.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/HolySwordsSpell/spell_hold.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/HolySwordsSpell/spell_release.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/IceSpikesSpell/spell_aftereffect.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/IceSpikesSpell/spell_cast.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/IceSpikesSpell/spell_end.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/IceSpikesSpell/spell_hold.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/IceSpikesSpell/spell_release.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/SpellEffect/effect_end.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/SpellEffect/holy_effect_start.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/AllySprites/SpellEffect/ice_effect_start.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/ArcaneRune.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/BetaBackground.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/BreakableWall/Break.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/BreakableWall/BreakHorizontal.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/BreakableWall/HorizontalStones.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/BreakableWall/Stones.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/chest_key.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/coin_Sheet.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Corridor.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/door_key.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Effects/Explosion/explosion_effect.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Effects/Explosion/explosion_end.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EmptyPotion.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/BringerOfDeath/DeathCrystalSpell/death_crystal.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/BringerOfDeath/DeathCrystalSpell/spell_end.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/BringerOfDeath/DeathHandSpell/death_hand.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/BringerOfDeath/DeathHandSpell/spell_end.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/BringerOfDeath/Moveset/attack.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/BringerOfDeath/Moveset/cast.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/BringerOfDeath/Moveset/dead.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/BringerOfDeath/Moveset/death.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/BringerOfDeath/Moveset/hurt.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/BringerOfDeath/Moveset/idle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/BringerOfDeath/Moveset/walk.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Attacks/BeamAttackSprites/BeamAttack.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Attacks/BeamAttackSprites/BeamAttackIdle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Attacks/DarkHandSprites/DarkHand.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Attacks/DarkHandSprites/DarkHandEnd.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Attacks/DarkPortalSprites/DarkPortal.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Attacks/DarkPortalSprites/DarkPortalEnd.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Attacks/EnchantingSphere/SphereDeath.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Attacks/EnchantingSphere/SphereEnd.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Attacks/EnchantingSphere/SphereIdle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Attacks/ExplodingEyeAttackSprites/ExplodingEye.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Attacks/ExplodingEyeAttackSprites/ExplodingEyeAttackIdle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Attacks/ExplodingEyeAttackSprites/EyeExploding.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Attacks/ExplodingEyeAttackSprites/EyeIdle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Attacks/ExplodingEyeAttackSprites/EyeSpawn.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Moveset/death_pt1.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Moveset/death_pt2.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Moveset/idle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Moveset/skill_1.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Moveset/skill_2.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Moveset/skill_3_pt1.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Moveset/skill_3_pt2.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Moveset/skill_4.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Moveset/skill_5.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Moveset/tp_in.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/DarkKnight/Moveset/tp_out.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/FlyingEye/Attack.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/FlyingEye/Dead.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/FlyingEye/Death.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/FlyingEye/Flight.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/FlyingEye/Hurt.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/FlyingEye/Idle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Goblin/Attack.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Goblin/Dead.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Goblin/Death.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Goblin/Hurt.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Goblin/Idle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Goblin/Run.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Mimic/attack.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Mimic/chest.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Mimic/crawl.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Mimic/dead.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Mimic/death.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Mimic/hit.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Mimic/idle_hidden.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Mimic/idle_revealed.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Mushroom/Attack.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Mushroom/Dead.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Mushroom/Death.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Mushroom/Hurt.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Mushroom/Idle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Mushroom/Run.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/EnemySprites/Skeleton/skeletonEnemySpriteAtlas.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Enviroment/PressurePlate/pressure_plate.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/ExoticSwords.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/FinalStartScreen.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Fonts/Font.spritefont</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Fonts/LargeBoldFont.spritefont</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Fonts/PressStart2P.spritefont</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Fonts/SmallFont.spritefont</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/FrostRune.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/GameObjects/chest/chest_end.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/GameObjects/chest/chest_idle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/GameObjects/chest/chest_opened.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/GameObjects/chest/chest_opening.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/GameObjects/chests_big.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/GameObjects/fire_trap.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/GameObjects/SpikeTrap/spike_trap_activation.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/GameObjects/SpikeTrap/spike_trap_active.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/GameObjects/SpikeTrap/spike_trap_hidden.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/GameObjects/SpikeTrap/spike_trap_hide.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/GameObjects/wooden_objects.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/GameOverScreen.JPG</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/GroundBooks.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/HUD/4-4.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/HUD/4-6.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/HUD/5-5.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/HUD/healthBar.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/HUD/healthBarBackground.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Items/Bomb/animation/bomb_end.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Items/Bomb/animation/bomb_explode.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Items/Bomb/animation/bomb_idle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Items/Bomb/ItemTexture/bomb_item_texture.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Items/Scroll.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/ItemsPotionA.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/MainMenuScreen/OptionsButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/MainMenuScreen/QuitButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/MainMenuScreen/ResumeButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/MainMenuScreen/StartButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/MainMenuScreen/TechdemoButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/MerchantSprites/MerchantIdle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/MiniMap.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Music/backgroundMusic.wav</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/mystical_flower.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/AllySprite.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/AttributesBar_41x9.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/AttributesIcons_17x17.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/BlackBigCircleBoxWithBorder_27x27.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/BlackMediumCircleBoxWithBorder_27x27.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/BlackSmallCircleBox_19x19.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/BlankEquipmentIcons_20x17.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/BottomPatternBG_128x112.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/BottomPatternPanel_119x17.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/BuffIcons_16x16.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/BuffIcons(WithoutStroke)_16x16.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/Button_52x14.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/CharacterBox_56x57.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/CoinIcon_16x18.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/CoinIcon(WithoutStroke)_16x18.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/CornerKnot_14x14.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/EquipLabel_13x14.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/HealthBarPanel_160x41.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/HeartIcons_32x32.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/hearts.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/HighlightButton_60x23.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/HighlightSlot_26x26.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/HotkeyBox_34x34.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/icon20.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/ItemBox_24x24.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/ItemInteractIcons_14x12.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/ItemsIcons_24x24.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/LeftArrowButton_7x10.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/MenusBox_34x34.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/MenusIcons_34x34.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/PatternMiddleBottomBG_199x48.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/PetIcons/release_v1.2-single_2.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/PetIcons/release_v1.2-single_54.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/PetIcons/release_v1.2-single_63.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/PetIcons/release_v1.2-single_7.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/Pipe_36x11.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/PlayerSprite.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/QuitIcon.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/RectangleBox_96x96.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/RightArrowButton_7x10.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/StatusIncDecButton_7x9.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/TitleBox_64x16.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/TopPatternBG_116x67.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/TopPatternPanel_01_33x15.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/TopPatternPanel_02_33x15.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/ValueBar_128x16.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/ValueBlue_120x8.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/NewHud/ValueRed_120x8.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/OptionsButtons/Resolution1Button.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/OptionsButtons/Resolution2Button.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/OptionsButtons/Resolution3Button.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/OptionsButtons/Resolution4Button.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/OptionsButtons/Resolution5Button.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/OptionsButtons/Resolution6Button.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/OptionsButtons/ReturnButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/OptionsScreen.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PauseMenu/Gear.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PauseMenu/PauseMenu.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PauseMenu/PauseQuitButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PauseMenu/PauseResumeButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSpellAttack/attack_end.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSpellAttack/attack.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSprites/armor_break.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSprites/armored_attack_trigger.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSprites/armored_attack.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSprites/armored_hit.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSprites/armored_idle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSprites/armored_run.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSprites/dead_body.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSprites/equip_armor.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSprites/reset_after_usual_attack.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSprites/revive.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSprites/usual_attack_trigger.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSprites/usual_attack.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSprites/usual_death.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSprites/usual_hit.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSprites/usual_idle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PetSprites/usual_run.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/Attacks.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/DeadBody.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/Death.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/Health.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/Hurt.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/Idle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/player_attack.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/player_dead.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/player_death.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/player_healing.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/player_hurt.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/player_idle.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/player_run_down.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/player_run_up.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/player_run.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/Run.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/RunDown.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/PlayerSpritesV2/RunUp.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/ResumeButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/RetryButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/rune_a.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/BackgroundShop.PNG</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/BackgroundShop6Fields.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/Battleaxe.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/BattleAxeLore.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/bomb.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/BombLore.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/bracelet.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/BuyButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/dagger.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/DaggerLore.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/Firebird.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/FirebirdLore.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/flail.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/FlailLore.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/HealingPotionLore.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/HealingSpell.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/health_necklaces.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/HealthNecklaceLore.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/HealthTier1.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/HealthTier2.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/HolySwords.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/HolySwordsLore.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/ice_shard.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/IceSpikes.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/IceSpikesLore.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/knight_sword.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/KnightSwordLore.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/ManaBraceletLore.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/ManaPotionLore.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/ManaTier1.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/ManaTier2.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/map_new.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/NextButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/nextPage.jpeg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/pet.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/PetLore.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/Pickaxe.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/potion_of_life.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/PotionOfLifeLore.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/PreviousButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/RefillButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/ResumeButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/SoldButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/speed_ring.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/SpeedRingLore.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/UnavailableButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/UpdateButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/UpgradeButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/WyvernSlayer.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Shop/WyvernSlayerLore.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/bodDeath/bod_death.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/bombExplosionSounds/bomb_explosion_sound.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/chestOpening/chest_openning_sound.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/finalRoom/final_room_sound.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/fireTrapSound/fire_trap_sound.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/fireTrapSounds/fire_trap_sound.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/flyingEyeAttackSounds/flying_eye_attack_sound.wav</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/flyingEyeDeathSounds/flying_eye_death_sound.wav</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/healingPotionSounds/healing_potion_sound.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/mimicAttackSounds/mimic_attack_sound.wav</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/mimicDeathSounds/mimic_death_sound.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/mushroomAttackSounds/mushroomAttack.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/mushroomDyingSounds/mushroomDying.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/playerDyingSounds/playerDyingSound.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/playerHittingSounds/player_sword_hit_sound_v1.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/playerWalkingSounds/walking_sound_1.wav</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/playerWalkingSounds/walking_sound_2.wav</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/playerWalkingSounds/walking_sound_3.wav</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/playerWalkingSounds/walking_sound_4.wav</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/playerWalkingSounds/walking_sound_5.wav</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/pressurePlateSounds/pressure_plate_sound.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/skeletonAttackingSounds/attackSound.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/skeletonDyingSounds/dyingSound.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/spikeTrapSounds/spike_trap_sound.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/woodenObjectsDestruction/wooden_object_destruction_sound.mp3</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/SpellIcons/Ally/FireBird.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/SpellIcons/Ally/Healing.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/SpellIcons/Ally/HolySwords.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/SpellIcons/Ally/IceSpikes.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/SpiritRune.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/StartButton.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Techdemo2.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/TechdemoButton3.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/textfieldBackground.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/TiledData/TextureAtlas/DesignAtlas.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/TiledData/TextureAtlas/MainAtlas.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/TiledData/TextureAtlas/SpiderwebAtlas.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/VitalityRune.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/WindRune.png</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/WinningScreen.jpg</File>
+    <File>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/WinningScreen2.jpg</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

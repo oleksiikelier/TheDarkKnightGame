@@ -1,0 +1,8 @@
+﻿2025-01-31 23:57:33.238 - System.ArgumentException: An item with the same key has already been added. Key: 1
+   at System.Collections.Generic.Dictionary`2.TryInsert(TKey key, TValue value, InsertionBehavior behavior)
+   at System.Collections.Generic.Dictionary`2.Add(TKey key, TValue value)
+   at TheDarkKnight.Objects.GameObjectManager.ImportGameObjects(List`1 gameObjects) in /Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Objects/GameObjectManager.cs:line 272
+   at TheDarkKnight.Managers.Game.LoadGame() in /Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Managers/Game.cs:line 148
+   at TheDarkKnight.Managers.ScreenManager.ProcessGameUpdates(GameTime gameTime) in /Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Managers/ScreenManager.cs:line 443
+   at TheDarkKnight.Managers.ScreenManager.Update(GameTime gameTime) in /Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Managers/ScreenManager.cs:line 240
+   at TheDarkKnight.DarkKnight.Update(GameTime gameTime) in /Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/DarkKnight.cs:line 67

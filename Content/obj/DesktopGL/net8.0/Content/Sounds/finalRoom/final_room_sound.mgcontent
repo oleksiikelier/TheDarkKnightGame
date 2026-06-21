@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/Sounds/finalRoom/final_room_sound.mp3</SourceFile>
+  <SourceTime>2025-01-30T18:12:44.0669457+01:00</SourceTime>
+  <DestFile>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/bin/DesktopGL/Content/Sounds/finalRoom/final_room_sound.xnb</DestFile>
+  <DestTime>2025-01-30T22:21:41.0525202+01:00</DestTime>
+  <Importer>Mp3Importer</Importer>
+  <ImporterTime>2024-08-16T19:05:56+02:00</ImporterTime>
+  <Processor>SongProcessor</Processor>
+  <ProcessorTime>2024-08-16T19:05:56+02:00</ProcessorTime>
+  <Parameters>
+    <Key>Quality</Key>
+    <Value>Best</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput>
+    <string>/Users/macbook/Desktop/Uni/S3/Sopra/sopra15/TheDarkKnight/Content/bin/DesktopGL/Content/Sounds/finalRoom/final_room_sound.ogg</string>
+  </BuildOutput>
+</PipelineBuildEvent>

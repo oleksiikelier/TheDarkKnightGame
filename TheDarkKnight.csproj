@@ -1,0 +1,105 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net8.0</TargetFramework>
+        <RollForward>Major</RollForward>
+        <PublishReadyToRun>false</PublishReadyToRun>
+        <TieredCompilation>false</TieredCompilation>
+    </PropertyGroup>
+    <PropertyGroup>
+        <ApplicationManifest>app.manifest</ApplicationManifest>
+        <ApplicationIcon>Icon.ico</ApplicationIcon>
+    </PropertyGroup>
+    <ItemGroup>
+        <None Remove="Icon.ico" />
+        <None Remove="Icon.bmp" />
+        <None Remove="Content\GameObjects\boxes_and_barrels.png" />
+        <None Remove="Content\GameObjects\flame_trap.png" />
+        <None Remove="Content\GameObjects\flame_trap_final.png" />
+        <None Remove="Content\GameObjects\flame_trap_final_final.png" />
+        <None Remove="Content\GameObjects\Fire Trap - Level 3.png" />
+        <None Remove="Content\TiledData\DoubleDoor\**" />
+        <None Remove="Content\TiledData\SingleDoor\**" />
+        <None Remove="Content\hearts.png" />
+        <None Remove="Content\TiledData\BetaMap_Background.csv" />
+        <None Remove="Content\TiledData\BetaMap_Collision.csv" />
+        <None Remove="Content\TiledData\BetaMap_Design.csv" />
+        <None Remove="Content\TiledData\BetaMap_RoomCleared.csv" />
+        <None Remove="Content\TiledData\FinalMap_Background.csv" />
+        <None Remove="Content\TiledData\FinalMap_Collisions.csv" />
+        <None Remove="Content\TiledData\FinalMap_Design.csv" />
+        <None Remove="Content\CorridorVertical\**" />
+        <None Remove="Content\CorridorHorizontal\**" />
+        <None Remove="Content\TiledData\TechDemo\**" />
+    </ItemGroup>
+    <ItemGroup>
+        <EmbeddedResource Include="Icon.ico">
+            <LogicalName>Icon.ico</LogicalName>
+        </EmbeddedResource>
+        <EmbeddedResource Include="Icon.bmp">
+            <LogicalName>Icon.bmp</LogicalName>
+        </EmbeddedResource>
+        <EmbeddedResource Remove="Content\TiledData\DoubleDoor\**" />
+        <EmbeddedResource Remove="Content\TiledData\SingleDoor\**" />
+        <EmbeddedResource Remove="Content\CorridorVertical\**" />
+        <EmbeddedResource Remove="Content\CorridorHorizontal\**" />
+        <EmbeddedResource Remove="Content\TiledData\TechDemo\**" />
+    </ItemGroup>
+    <ItemGroup>
+        <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.2.1105" />
+        <PackageReference Include="MonoGame.Content.Builder.Task" Version="3.8.2.1105" />
+    </ItemGroup>
+    <ItemGroup>
+      <Folder Include="Content\AllySprites\Ally\" />
+      <Folder Include="Content\EnemySprites\Mimic\" />
+      <Folder Include="Content\EnemySprites\Mushroom\" />
+      <Folder Include="Content\PetSprites\" />
+      <Folder Include="Content\Sounds\mushroomAttackSounds\" />
+      <Folder Include="Content\Sounds\skeletonDyingSound\" />
+    </ItemGroup>
+    <ItemGroup>
+      <Compile Remove="Game\Components\PlayerEnemyCollisionComponent.cs" />
+      <Compile Remove="Game\Components\Collision\CollidingWithWallsComponent.cs" />
+      <Compile Remove="Content\TiledData\DoubleDoor\**" />
+      <Compile Remove="Content\TiledData\SingleDoor\**" />
+      <Compile Remove="Screens\TechDemoScreen.cs" />
+      <Compile Remove="Content\CorridorVertical\**" />
+      <Compile Remove="Content\CorridorHorizontal\**" />
+      <Compile Remove="Game\Components\Drawing\StationaryObjectDrawComponents\BreakableWallDrawComponent.cs" />
+      <Compile Remove="Game\Components\Movement\CharacterPathfindingComponent.cs" />
+      <Compile Remove="Content\TiledData\TechDemo\**" />
+    </ItemGroup>
+    <ItemGroup>
+      <Content Include="..\..\..\..\Documents\FinalTiled\FinalCSV\TechDemo\TechDemo_Background.csv">
+        <Link>Content\TiledData\TechDemo\TechDemo_Background.csv</Link>
+      </Content>
+      <Content Include="..\..\..\..\Documents\FinalTiled\FinalCSV\TechDemo\TechDemo_Carpet.csv">
+        <Link>Content\TiledData\TechDemo\TechDemo_Carpet.csv</Link>
+      </Content>
+      <Content Include="..\..\..\..\Documents\FinalTiled\FinalCSV\TechDemo\TechDemo_Collision.csv">
+        <Link>Content\TiledData\TechDemo\TechDemo_Collision.csv</Link>
+      </Content>
+      <Content Include="..\..\..\..\Documents\FinalTiled\FinalCSV\TechDemo\TechDemo_Design.csv">
+        <Link>Content\TiledData\TechDemo\TechDemo_Design.csv</Link>
+      </Content>
+      <Content Include="..\..\..\..\Documents\FinalTiled\FinalCSV\TechDemo\TechDemo_Spiderweb.csv">
+        <Link>Content\TiledData\TechDemo\TechDemo_Spiderweb.csv</Link>
+      </Content>
+      <Content Include="..\..\..\..\Documents\FinalTiled\FinalCSV\TechDemo\TechDemo_Walls.csv">
+        <Link>Content\TiledData\TechDemo\TechDemo_Walls.csv</Link>
+      </Content>
+      <Content Include="..\..\..\..\Downloads\coin_Sheet.png">
+        <Link>Content\coin_Sheet.png</Link>
+      </Content>
+      <Content Include="..\..\..\..\Downloads\KnightSwordLore.png">
+        <Link>Content\Shop\KnightSwordLore.png</Link>
+      </Content>
+      <Content Include="Content\TiledData\TextureAtlas\DesignAtlas.png" />
+      <Content Include="Content\TiledData\TextureAtlas\MainAtlas.png" />
+      <Content Include="Content\TiledData\TextureAtlas\SpiderwebAtlas.png" />
+    </ItemGroup>
+    <Target Name="RestoreDotnetTools" BeforeTargets="Restore">
+        <Message Text="Restoring dotnet tools" Importance="High" />
+        <Exec Command="dotnet tool restore" />
+    </Target>
+</Project>
